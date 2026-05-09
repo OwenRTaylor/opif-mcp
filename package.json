@@ -1,0 +1,10 @@
+{
+  "name": "ocif-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.mjs",
+  "dependencies": {
+  "@modelcontextprotocol/sdk": "1.25.2",
+  "node-fetch": "^3.3.2"
+}
+}
